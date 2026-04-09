@@ -1,0 +1,1 @@
+{"id":"/_next/static/chunks/ca73244ce4887511.js","path":"/_next/static/chunks/ca73244ce4887511.js","sha":"622b36c739d06be49834440e2c0f6427afed057b","mime_type":"application/javascript","size":13301,"site_id":"74ce9b4f-9b4a-4c41-9d24-6427e168c4fa","deploy_id":"698da26c5946f5d5398ac5c7"}

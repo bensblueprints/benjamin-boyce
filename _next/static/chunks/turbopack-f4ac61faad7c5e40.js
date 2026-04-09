@@ -1,0 +1,1 @@
+{"id":"/_next/static/chunks/turbopack-f4ac61faad7c5e40.js","path":"/_next/static/chunks/turbopack-f4ac61faad7c5e40.js","sha":"b27c097c88c53580f8e8a75db71a3010ae0fd58b","mime_type":"application/javascript","size":10196,"site_id":"74ce9b4f-9b4a-4c41-9d24-6427e168c4fa","deploy_id":"698da26c5946f5d5398ac5c7"}
